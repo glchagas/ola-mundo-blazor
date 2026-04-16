@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\4261214288\\Documents\\aleatoria\\OlaMundo\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\OlaMundo.bundle.scp.css",
+      "PackagePath": "staticwebassets\\OlaMundo.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\4261214288\\Documents\\aleatoria\\OlaMundo\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\4261214288\\Documents\\aleatoria\\OlaMundo\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\4261214288\\Documents\\aleatoria\\OlaMundo\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\4261214288\\Documents\\aleatoria\\OlaMundo\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.OlaMundo.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.OlaMundo.props",
+      "PackagePath": "build\\OlaMundo.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.OlaMundo.props",
+      "PackagePath": "buildMultiTargeting\\OlaMundo.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.OlaMundo.props",
+      "PackagePath": "buildTransitive\\OlaMundo.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
